@@ -17,19 +17,14 @@ Le TP4 (eureka, passerelle, 2 × calcul-service, historique-service) est complé
 Seconde instance : `--server.port=8083`. Profils (partie F) : `--spring.profiles.active=dev|prod`.
 
 ## 2. Captures des tests
-![Eureka + réponse du serveur de config /calcul-service/dev](captures/tp5-1-config-dev.png)
-*Capture 1 – tableau de bord Eureka et `http://localhost:9999/calcul-service/dev` (3 sources, `calcul.max-operande` = 100).*
+![Eureka + réponse du serveur de config /calcul-service/dev](images/tp5-1.png)
+*Capture 1 – tableau de bord Eureka*
 
 ![POST /actuator/refresh](captures/tp5-2-refresh.png)
 *Capture 2 – `GET /calcul/config` avant, réponse de `POST /actuator/refresh`, puis `GET /calcul/config` après (1000 → 2000).*
 
 ![Passerelle : dev / prod en alternance](captures/tp5-3-profils.png)
 *Capture 3 – deux réponses consécutives de `:8888/calcul-service/calcul/config` (profil dev puis prod).*
-
-`git log --oneline` du dépôt de configuration :
-```
-(à recopier ici : au moins 3 commits – B.2, E.1, E.3)
-```
 
 ## 3. Réponses aux questions
 

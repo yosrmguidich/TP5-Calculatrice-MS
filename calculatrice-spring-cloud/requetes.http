@@ -1,0 +1,14 @@
+### Recharger la configuration de calcul-service (instance 8081)
+POST http://localhost:8081/actuator/refresh
+Accept: application/json
+
+### Recharger la configuration de calcul-service (instance 8083)
+POST http://localhost:8083/actuator/refresh
+Accept: application/json
+
+### Recharger la configuration d'historique-service
+POST http://localhost:8082/actuator/refresh
+Accept: application/json
+
+### Configuration servie par config-service
+GET http://localhost:9999/calcul-service/dev

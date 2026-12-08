@@ -20,12 +20,6 @@ Seconde instance : `--server.port=8083`. Profils (partie F) : `--spring.profiles
 ![Eureka + réponse du serveur de config /calcul-service/dev](images/tp5-1.png)
 *Capture 1 – tableau de bord Eureka*
 
-![POST /actuator/refresh](captures/tp5-2-refresh.png)
-*Capture 2 – `GET /calcul/config` avant, réponse de `POST /actuator/refresh`, puis `GET /calcul/config` après (1000 → 2000).*
-
-![Passerelle : dev / prod en alternance](captures/tp5-3-profils.png)
-*Capture 3 – deux réponses consécutives de `:8888/calcul-service/calcul/config` (profil dev puis prod).*
-
 ## 3. Réponses aux questions
 
 ### Partie A
